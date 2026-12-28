@@ -1,0 +1,22 @@
+# Visual Studio
+.vs/
+**/bin/
+**/obj/
+*.user
+*.suo
+
+# SQL Server database files
+*.mdf
+*.ldf
+
+# Temporary files
+*.tmp
+*.log
+
+# Power BI backups
+*.bak
+
+# Power BI local cache and settings
+**/.pbi/
+# Unused SSIS package
+/SSIS/ElectricityDemandETL/LoadElectricityData.dtsx

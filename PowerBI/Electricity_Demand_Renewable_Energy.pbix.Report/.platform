@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Electricity_Demand_Renewable_Energy.pbix"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "50ae9e2f-4fae-4c9c-92ae-a15551ae9fc2"
+  }
+}

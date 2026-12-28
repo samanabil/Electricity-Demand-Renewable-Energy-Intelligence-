@@ -1,0 +1,115 @@
+{
+  "name": "Energy Consumption",
+  "dataColors": [
+    "#E3C46E",
+    "#F2EFE6",
+    "#B07D4A",
+    "#7F98B5",
+    "#5EA8A0",
+    "#C98C9A",
+    "#8E8E99",
+    "#D4B483"
+  ],
+  "background": "#0A0A0C",
+  "foreground": "#F2EFE6",
+  "tableAccent": "#E3C46E",
+  "good": "#7FC99A",
+  "neutral": "#E3C46E",
+  "bad": "#D9736D",
+  "maximum": "#7FC99A",
+  "center": "#E3C46E",
+  "minimum": "#D9736D",
+  "null": "#A8A392",
+  "textClasses": {
+    "callout": {
+      "fontFace": "Cambria",
+      "fontSize": 30,
+      "color": "#F2EFE6"
+    },
+    "title": {
+      "fontFace": "Cambria",
+      "fontSize": 13,
+      "color": "#F2EFE6"
+    },
+    "header": {
+      "fontFace": "Cambria",
+      "fontSize": 11,
+      "color": "#F2EFE6"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 10,
+      "color": "#F2EFE6"
+    }
+  },
+  "visualStyles": {
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#0A0A0C"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "outspace": [
+          {
+            "color": {
+              "solid": {
+                "color": "#0A0A0C"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    },
+    "*": {
+      "*": {
+        "background": [
+          {
+            "show": false,
+            "color": {
+              "solid": {
+                "color": "#151518"
+              }
+            },
+            "transparency": 100
+          }
+        ],
+        "border": [
+          {
+            "show": false,
+            "color": {
+              "solid": {
+                "color": "#3D3C3D"
+              }
+            },
+            "radius": 8
+          }
+        ],
+        "title": [
+          {
+            "show": true,
+            "fontFamily": "Cambria",
+            "fontSize": 13,
+            "fontColor": {
+              "solid": {
+                "color": "#F2EFE6"
+              }
+            },
+            "alignment": "left"
+          }
+        ],
+        "dropShadow": [
+          {
+            "show": false
+          }
+        ]
+      }
+    }
+  }
+}

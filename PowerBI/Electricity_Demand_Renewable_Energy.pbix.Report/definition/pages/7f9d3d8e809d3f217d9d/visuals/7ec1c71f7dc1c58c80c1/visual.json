@@ -1,0 +1,224 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "7ec1c71f7dc1c58c80c1",
+  "position": {
+    "x": 720.57527679488635,
+    "y": 424.71863942472316,
+    "z": 5000,
+    "height": 295.85663737016318,
+    "width": 531.227028877982,
+    "tabOrder": 5000
+  },
+  "visual": {
+    "visualType": "scatterChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Gold DailyElectricityWeather"
+                    }
+                  },
+                  "Property": "ElectricityDate"
+                }
+              },
+              "queryRef": "Gold DailyElectricityWeather.ElectricityDate",
+              "nativeQueryRef": "ElectricityDate",
+              "active": true
+            }
+          ]
+        },
+        "X": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Gold DailyElectricityWeather"
+                        }
+                      },
+                      "Property": "TemperatureMeanC"
+                    }
+                  },
+                  "Function": 1
+                }
+              },
+              "queryRef": "Gold DailyElectricityWeather.TemperatureMeanC",
+              "nativeQueryRef": "Mean Temperature (°C)",
+              "active": true,
+              "displayName": "Mean Temperature (°C)"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Gold DailyElectricityWeather"
+                        }
+                      },
+                      "Property": "AverageLoadMW"
+                    }
+                  },
+                  "Function": 1
+                }
+              },
+              "queryRef": "Sum(Gold DailyElectricityWeather.AverageLoadMW)",
+              "nativeQueryRef": "Average Demand (MW)",
+              "displayName": "Average Demand (MW)"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Aggregation": {
+                "Expression": {
+                  "Column": {
+                    "Expression": {
+                      "SourceRef": {
+                        "Entity": "Gold DailyElectricityWeather"
+                      }
+                    },
+                    "Property": "AverageLoadMW"
+                  }
+                },
+                "Function": 0
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "objects": {
+      "categoryAxis": [
+        {
+          "properties": {
+            "showAxisTitle": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "invertAxis": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Berlin Temperature vs. Germany Electricity Demand (2019)'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "dropShadow": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "annotations": [
+    {
+      "name": "VizForge.SlotId",
+      "value": "donut-1em5up28"
+    },
+    {
+      "name": "VizForge.VisualKind",
+      "value": "donut"
+    }
+  ]
+}

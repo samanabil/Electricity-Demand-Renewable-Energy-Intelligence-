@@ -1,0 +1,1034 @@
+cultureInfo en-US
+
+	linguisticMetadata =
+			{
+			  "Version": "4.1.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "gold_DailyElectricityWeather": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Gold DailyElectricityWeather"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "gold DailyElectricityWeather": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "gold_DailyElectricityWeather.electricity_date": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Gold DailyElectricityWeather",
+			          "ConceptualProperty": "ElectricityDate"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "electricity date": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ElectricityDate": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        },
+			        {
+			          "electricity moment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "electricity period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "Select Date Range": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "gold_DailyElectricityWeather.average_load_MW": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Gold DailyElectricityWeather",
+			          "ConceptualProperty": "AverageLoadMW"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "average load MW": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "AverageLoadMW": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "MW": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "load MW": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "gold_DailyElectricityWeather.peak_load_MW": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Gold DailyElectricityWeather",
+			          "ConceptualProperty": "PeakLoadMW"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "peak load MW": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "PeakLoadMW": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "MW": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "load MW": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "gold_DailyElectricityWeather.average_solar_generation_MW": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Gold DailyElectricityWeather",
+			          "ConceptualProperty": "AverageSolarGenerationMW"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "average solar generation MW": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "AverageSolarGenerationMW": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "gold_DailyElectricityWeather.average_wind_generation_MW": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Gold DailyElectricityWeather",
+			          "ConceptualProperty": "AverageWindGenerationMW"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "average wind generation MW": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "AverageWindGenerationMW": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "MW": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "generation MW": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "wind generation MW": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "gold_DailyElectricityWeather.renewable_share_pct": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Gold DailyElectricityWeather",
+			          "ConceptualProperty": "RenewableSharePct"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "renewable share pct": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "RenewableSharePct": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "gold_DailyElectricityWeather.temperature_mean_C": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Gold DailyElectricityWeather",
+			          "ConceptualProperty": "TemperatureMeanC"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "temperature mean C": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "TemperatureMeanC": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "C": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "mean C": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "gold_DailyElectricityWeather.temperature_max_C": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Gold DailyElectricityWeather",
+			          "ConceptualProperty": "TemperatureMaxC"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "temperature max C": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "TemperatureMaxC": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "C": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "max C": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "temperature maximum c": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "maximum c": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "gold_DailyElectricityWeather.temperature_min_C": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Gold DailyElectricityWeather",
+			          "ConceptualProperty": "TemperatureMinC"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "temperature min C": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "TemperatureMinC": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "C": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "min C": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "temperature minimum c": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "minimum c": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "gold_DailyElectricityWeather.precipitation_MM": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Gold DailyElectricityWeather",
+			          "ConceptualProperty": "PrecipitationMM"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "precipitation MM": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "PrecipitationMM": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "MM": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "gold_DailyElectricityWeather.wind_speed_max_kmh": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Gold DailyElectricityWeather",
+			          "ConceptualProperty": "WindSpeedMaxKmh"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "wind speed max kmh": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "WindSpeedMaxKmh": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "wind speed maximum kmh": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        }
+			      ]
+			    },
+			    "gold_DailyElectricityWeather.month": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Gold DailyElectricityWeather",
+			          "ConceptualProperty": "Month"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "month": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "mth": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        }
+			      ]
+			    },
+			    "gold_DailyElectricityWeather.month_number": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Gold DailyElectricityWeather",
+			          "ConceptualProperty": "MonthNumber"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "month number": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "MonthNumber": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "month no": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "mth number": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        }
+			      ]
+			    },
+			    "gold_DailyElectricityWeather.wind__solar_share_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Gold DailyElectricityWeather",
+			          "ConceptualProperty": "Wind + Solar Share %"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "wind + solar share %": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "wind + solar share percentage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "wind + solar share pct": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.757
+			          }
+			        },
+			        {
+			          "Wind + Solar Share": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    }
+			  },
+			  "Relationships": {
+			    "gold_DailyElectricityWeather_has_wind__solar_share_": {
+			      "Binding": {
+			        "ConceptualEntity": "Gold DailyElectricityWeather"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "gold_DailyElectricityWeather": {
+			          "Target": {
+			            "Entity": "gold_DailyElectricityWeather"
+			          }
+			        },
+			        "gold_DailyElectricityWeather.wind__solar_share_": {
+			          "Target": {
+			            "Entity": "gold_DailyElectricityWeather.wind__solar_share_"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "gold_DailyElectricityWeather"
+			            },
+			            "Object": {
+			              "Role": "gold_DailyElectricityWeather.wind__solar_share_"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "gold_DailyElectricityWeathers_have_wind__solar_share_"
+			        }
+			      ]
+			    },
+			    "gold_DailyElectricityWeather_has_month_number": {
+			      "Binding": {
+			        "ConceptualEntity": "Gold DailyElectricityWeather"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "gold_DailyElectricityWeather": {
+			          "Target": {
+			            "Entity": "gold_DailyElectricityWeather"
+			          }
+			        },
+			        "gold_DailyElectricityWeather.month_number": {
+			          "Target": {
+			            "Entity": "gold_DailyElectricityWeather.month_number"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "gold_DailyElectricityWeather"
+			            },
+			            "Object": {
+			              "Role": "gold_DailyElectricityWeather.month_number"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "gold_DailyElectricityWeathers_have_month_numbers"
+			        }
+			      ]
+			    },
+			    "gold_DailyElectricityWeather_has_month": {
+			      "Binding": {
+			        "ConceptualEntity": "Gold DailyElectricityWeather"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "gold_DailyElectricityWeather": {
+			          "Target": {
+			            "Entity": "gold_DailyElectricityWeather"
+			          }
+			        },
+			        "gold_DailyElectricityWeather.month": {
+			          "Target": {
+			            "Entity": "gold_DailyElectricityWeather.month"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "gold_DailyElectricityWeather"
+			            },
+			            "Object": {
+			              "Role": "gold_DailyElectricityWeather.month"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "gold_DailyElectricityWeathers_have_months"
+			        }
+			      ]
+			    },
+			    "gold_DailyElectricityWeather_has_wind_speed_max_kmh": {
+			      "Binding": {
+			        "ConceptualEntity": "Gold DailyElectricityWeather"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "gold_DailyElectricityWeather": {
+			          "Target": {
+			            "Entity": "gold_DailyElectricityWeather"
+			          }
+			        },
+			        "gold_DailyElectricityWeather.wind_speed_max_kmh": {
+			          "Target": {
+			            "Entity": "gold_DailyElectricityWeather.wind_speed_max_kmh"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "gold_DailyElectricityWeather"
+			            },
+			            "Object": {
+			              "Role": "gold_DailyElectricityWeather.wind_speed_max_kmh"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "gold_DailyElectricityWeathers_have_wind_speed_max_kmhs"
+			        }
+			      ]
+			    },
+			    "gold_DailyElectricityWeather_has_precipitation_MM": {
+			      "Binding": {
+			        "ConceptualEntity": "Gold DailyElectricityWeather"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "gold_DailyElectricityWeather": {
+			          "Target": {
+			            "Entity": "gold_DailyElectricityWeather"
+			          }
+			        },
+			        "gold_DailyElectricityWeather.precipitation_MM": {
+			          "Target": {
+			            "Entity": "gold_DailyElectricityWeather.precipitation_MM"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "gold_DailyElectricityWeather"
+			            },
+			            "Object": {
+			              "Role": "gold_DailyElectricityWeather.precipitation_MM"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "gold_DailyElectricityWeathers_have_precipitation_MMs"
+			        }
+			      ]
+			    },
+			    "gold_DailyElectricityWeather_has_temperature_min_C": {
+			      "Binding": {
+			        "ConceptualEntity": "Gold DailyElectricityWeather"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "gold_DailyElectricityWeather": {
+			          "Target": {
+			            "Entity": "gold_DailyElectricityWeather"
+			          }
+			        },
+			        "gold_DailyElectricityWeather.temperature_min_C": {
+			          "Target": {
+			            "Entity": "gold_DailyElectricityWeather.temperature_min_C"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "gold_DailyElectricityWeather"
+			            },
+			            "Object": {
+			              "Role": "gold_DailyElectricityWeather.temperature_min_C"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "gold_DailyElectricityWeathers_have_temperature_min_C"
+			        }
+			      ]
+			    },
+			    "gold_DailyElectricityWeather_has_temperature_max_C": {
+			      "Binding": {
+			        "ConceptualEntity": "Gold DailyElectricityWeather"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "gold_DailyElectricityWeather": {
+			          "Target": {
+			            "Entity": "gold_DailyElectricityWeather"
+			          }
+			        },
+			        "gold_DailyElectricityWeather.temperature_max_C": {
+			          "Target": {
+			            "Entity": "gold_DailyElectricityWeather.temperature_max_C"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "gold_DailyElectricityWeather"
+			            },
+			            "Object": {
+			              "Role": "gold_DailyElectricityWeather.temperature_max_C"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "gold_DailyElectricityWeathers_have_temperature_max_C"
+			        }
+			      ]
+			    },
+			    "gold_DailyElectricityWeather_has_temperature_mean_C": {
+			      "Binding": {
+			        "ConceptualEntity": "Gold DailyElectricityWeather"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "gold_DailyElectricityWeather": {
+			          "Target": {
+			            "Entity": "gold_DailyElectricityWeather"
+			          }
+			        },
+			        "gold_DailyElectricityWeather.temperature_mean_C": {
+			          "Target": {
+			            "Entity": "gold_DailyElectricityWeather.temperature_mean_C"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "gold_DailyElectricityWeather"
+			            },
+			            "Object": {
+			              "Role": "gold_DailyElectricityWeather.temperature_mean_C"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "gold_DailyElectricityWeathers_have_temperature_mean_C"
+			        }
+			      ]
+			    },
+			    "gold_DailyElectricityWeather_has_renewable_share_pct": {
+			      "Binding": {
+			        "ConceptualEntity": "Gold DailyElectricityWeather"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "gold_DailyElectricityWeather": {
+			          "Target": {
+			            "Entity": "gold_DailyElectricityWeather"
+			          }
+			        },
+			        "gold_DailyElectricityWeather.renewable_share_pct": {
+			          "Target": {
+			            "Entity": "gold_DailyElectricityWeather.renewable_share_pct"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "gold_DailyElectricityWeather"
+			            },
+			            "Object": {
+			              "Role": "gold_DailyElectricityWeather.renewable_share_pct"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "gold_DailyElectricityWeathers_have_renewable_share_pcts"
+			        }
+			      ]
+			    },
+			    "gold_DailyElectricityWeather_has_average_wind_generation_MW": {
+			      "Binding": {
+			        "ConceptualEntity": "Gold DailyElectricityWeather"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "gold_DailyElectricityWeather": {
+			          "Target": {
+			            "Entity": "gold_DailyElectricityWeather"
+			          }
+			        },
+			        "gold_DailyElectricityWeather.average_wind_generation_MW": {
+			          "Target": {
+			            "Entity": "gold_DailyElectricityWeather.average_wind_generation_MW"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "gold_DailyElectricityWeather"
+			            },
+			            "Object": {
+			              "Role": "gold_DailyElectricityWeather.average_wind_generation_MW"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "gold_DailyElectricityWeathers_have_average_wind_generation_MW"
+			        }
+			      ]
+			    },
+			    "gold_DailyElectricityWeather_has_average_solar_generation_MW": {
+			      "Binding": {
+			        "ConceptualEntity": "Gold DailyElectricityWeather"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "gold_DailyElectricityWeather": {
+			          "Target": {
+			            "Entity": "gold_DailyElectricityWeather"
+			          }
+			        },
+			        "gold_DailyElectricityWeather.average_solar_generation_MW": {
+			          "Target": {
+			            "Entity": "gold_DailyElectricityWeather.average_solar_generation_MW"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "gold_DailyElectricityWeather"
+			            },
+			            "Object": {
+			              "Role": "gold_DailyElectricityWeather.average_solar_generation_MW"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "gold_DailyElectricityWeathers_have_average_solar_generation_MW"
+			        }
+			      ]
+			    },
+			    "gold_DailyElectricityWeather_has_peak_load_MW": {
+			      "Binding": {
+			        "ConceptualEntity": "Gold DailyElectricityWeather"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "gold_DailyElectricityWeather": {
+			          "Target": {
+			            "Entity": "gold_DailyElectricityWeather"
+			          }
+			        },
+			        "gold_DailyElectricityWeather.peak_load_MW": {
+			          "Target": {
+			            "Entity": "gold_DailyElectricityWeather.peak_load_MW"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "gold_DailyElectricityWeather"
+			            },
+			            "Object": {
+			              "Role": "gold_DailyElectricityWeather.peak_load_MW"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "gold_DailyElectricityWeathers_have_peak_load_MW"
+			        }
+			      ]
+			    },
+			    "gold_DailyElectricityWeather_has_average_load_MW": {
+			      "Binding": {
+			        "ConceptualEntity": "Gold DailyElectricityWeather"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "gold_DailyElectricityWeather": {
+			          "Target": {
+			            "Entity": "gold_DailyElectricityWeather"
+			          }
+			        },
+			        "gold_DailyElectricityWeather.average_load_MW": {
+			          "Target": {
+			            "Entity": "gold_DailyElectricityWeather.average_load_MW"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "gold_DailyElectricityWeather"
+			            },
+			            "Object": {
+			              "Role": "gold_DailyElectricityWeather.average_load_MW"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "gold_DailyElectricityWeathers_have_average_load_MW"
+			        }
+			      ]
+			    },
+			    "gold_DailyElectricityWeather_has_electricity_date": {
+			      "Binding": {
+			        "ConceptualEntity": "Gold DailyElectricityWeather"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "gold_DailyElectricityWeather": {
+			          "Target": {
+			            "Entity": "gold_DailyElectricityWeather"
+			          }
+			        },
+			        "gold_DailyElectricityWeather.electricity_date": {
+			          "Target": {
+			            "Entity": "gold_DailyElectricityWeather.electricity_date"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "gold_DailyElectricityWeather"
+			            },
+			            "Object": {
+			              "Role": "gold_DailyElectricityWeather.electricity_date"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "gold_DailyElectricityWeathers_have_electricity_dates"
+			        }
+			      ]
+			    }
+			  },
+			  "Agents": {
+			    "Internal": {
+			      "Version": "1.1.0"
+			    }
+			  }
+			}
+		contentType: json
+

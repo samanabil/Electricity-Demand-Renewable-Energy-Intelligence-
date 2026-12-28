@@ -1,0 +1,148 @@
+table 'Gold DailyElectricityWeather'
+	lineageTag: f530a63c-696f-4647-9a8d-156ae9e9ada5
+
+	measure 'Wind + Solar Share %' = AVERAGE ('Gold DailyElectricityWeather'[RenewableSharePct]) / 100
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 79751e32-549a-4a0a-a0cf-54d95241386b
+
+	column ElectricityDate
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 9674e76d-0bb3-4c13-8f7b-96428843a70d
+		summarizeBy: none
+		sourceColumn: ElectricityDate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column AverageLoadMW
+		dataType: double
+		lineageTag: 1df712c0-feef-4c1d-81ea-de405694064a
+		summarizeBy: sum
+		sourceColumn: AverageLoadMW
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column PeakLoadMW
+		dataType: double
+		lineageTag: ed2b0360-b35b-4c12-92d9-079a24fd7371
+		summarizeBy: sum
+		sourceColumn: PeakLoadMW
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column AverageSolarGenerationMW
+		dataType: double
+		lineageTag: c7f443b1-edbe-4c2e-884a-572a4a9114c9
+		summarizeBy: sum
+		sourceColumn: AverageSolarGenerationMW
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column AverageWindGenerationMW
+		dataType: double
+		lineageTag: 5277a317-7e92-4e44-80ef-49b1a693b3c5
+		summarizeBy: sum
+		sourceColumn: AverageWindGenerationMW
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column RenewableSharePct
+		dataType: double
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: dd8bd96f-278b-48a2-83c6-dec1f94ffe28
+		summarizeBy: sum
+		sourceColumn: RenewableSharePct
+
+		annotation SummarizationSetBy = Automatic
+
+	column TemperatureMeanC
+		dataType: double
+		lineageTag: 09322624-721d-48c6-8512-e6d9a9341437
+		summarizeBy: sum
+		sourceColumn: TemperatureMeanC
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column TemperatureMaxC
+		dataType: double
+		lineageTag: f1c68a8f-df51-442e-b244-3c3f9ee5f1b0
+		summarizeBy: sum
+		sourceColumn: TemperatureMaxC
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column TemperatureMinC
+		dataType: double
+		lineageTag: bb968f6e-28b6-4905-ba51-9c4511b4cbe0
+		summarizeBy: sum
+		sourceColumn: TemperatureMinC
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column PrecipitationMM
+		dataType: double
+		lineageTag: 7073a1d9-be33-4171-a2d1-15f04466aa90
+		summarizeBy: sum
+		sourceColumn: PrecipitationMM
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column WindSpeedMaxKmh
+		dataType: double
+		lineageTag: d465c1c5-19ab-4387-ac0a-af3ffcc33315
+		summarizeBy: sum
+		sourceColumn: WindSpeedMaxKmh
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Month = FORMAT([ElectricityDate], "MMM")
+		lineageTag: 1d6aedcf-879d-4c04-a5bc-f4b7bd42dfd8
+		summarizeBy: none
+		sortByColumn: MonthNumber
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column MonthNumber = MONTH([ElectricityDate])
+		formatString: 0
+		lineageTag: 807dff92-09f2-45cd-976e-7aef25af2038
+		summarizeBy: sum
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Gold DailyElectricityWeather' = m
+		mode: import
+		source =
+				let
+				    Source = Sql.Database("localhost", "ElectricityDW"),
+				    Gold_DailyElectricityWeather = Source{[Schema="Gold",Item="DailyElectricityWeather"]}[Data]
+				in
+				    Gold_DailyElectricityWeather
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+
