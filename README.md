@@ -1,162 +1,65 @@
-\# Electricity Demand \& Renewable Energy Intelligence
+# Electricity Demand & Renewable Energy Intelligence
 
+An end-to-end data warehousing and business intelligence project analyzing Germany's electricity demand, wind and solar generation, and Berlin's weather conditions throughout 2019.
 
+## Dashboard Preview
 
-An end-to-end data warehousing and analytics project exploring Germany's electricity demand, wind and solar generation, and the relationship between electricity demand and weather conditions in Berlin during 2019.
+![Power BI Dashboard](Assets/Dashboard/dashboard_overview.png)
 
+## Project Overview
 
+This project implements a data warehouse using the Bronze, Silver, and Gold architecture. It integrates hourly electricity data with daily weather data, transforms the datasets using SQL Server and SSIS, and presents the results through an interactive Power BI dashboard.
 
-\## Dashboard Preview
+## Dashboard Highlights
 
+- Average and peak electricity demand.
+- Wind and solar generation.
+- Wind and solar share of electricity demand.
+- Daily electricity demand trends.
+- Monthly demand and renewable generation comparisons.
+- Berlin temperature and electricity demand analysis.
 
+## Data Sources
 
-!\[Power BI Dashboard](Assets/Dashboard/dashboard\_overview.png)
+- **Electricity:** Open Power System Data (OPSD), Germany, 2019.
+- **Weather:** Open-Meteo historical weather data for Berlin, 2019.
 
+## Data Warehouse Architecture
 
+- **Bronze:** Raw electricity and weather data.
+- **Silver:** Cleaned and transformed datasets.
+- **Gold:** Daily aggregated electricity and weather metrics for analytics.
 
-\## Project Overview
+## ETL Process
 
+1. Extract raw electricity and weather CSV files.
+2. Load source data into SQL Server using SSIS.
+3. Clean and transform data into the Silver layer.
+4. Aggregate daily metrics into the Gold layer.
+5. Connect Power BI to the Gold layer for reporting.
 
+## Technologies Used
 
-This project builds a data pipeline and analytical dashboard using SQL Server, SSIS, and Power BI. It transforms raw electricity and weather datasets into a structured data warehouse and presents key insights through interactive visualizations.
+- SQL Server
+- SQL
+- SQL Server Integration Services (SSIS)
+- Power BI
+- Power Query
+- DAX
 
+## Key Notes
 
+- Analysis covers the year 2019.
+- Electricity demand and generation values are measured in MW.
+- Renewable share represents wind and solar generation relative to electricity demand; it does not represent all renewable sources.
+- Weather data represents Berlin and should not be interpreted as nationwide German weather.
+- The dashboard explores relationships between weather and electricity demand, not causation.
 
-\## Dashboard Highlights
+## Repository Structure
 
-
-
-\- \*\*Average Electricity Demand:\*\* Daily average electricity demand across Germany.
-
-\- \*\*Peak Demand:\*\* Highest daily peak electricity demand.
-
-\- \*\*Wind + Solar Share:\*\* Contribution of wind and solar generation to electricity demand.
-
-\- \*\*Wind Generation:\*\* Average daily wind generation.
-
-\- \*\*Demand Trends:\*\* Daily electricity demand throughout 2019.
-
-\- \*\*Renewable Generation:\*\* Monthly comparison of average wind and solar generation.
-
-\- \*\*Weather Analysis:\*\* Relationship between Berlin's daily mean temperature and Germany's average electricity demand.
-
-
-
-\## Data Sources
-
-
-
-\- \*\*Electricity Data:\*\* Open Power System Data (OPSD), Germany, 2019.
-
-\- \*\*Weather Data:\*\* Open-Meteo historical weather data for Berlin, 2019.
-
-
-
-The electricity dataset contains hourly observations, while the weather dataset contains daily observations.
-
-
-
-\## Data Warehouse
-
-
-
-The project follows a three-layer data warehouse structure:
-
-
-
-\- \*\*Bronze:\*\* Raw electricity and weather data.
-
-\- \*\*Silver:\*\* Cleaned and transformed datasets.
-
-\- \*\*Gold:\*\* Daily aggregated electricity and weather data, prepared for analytics.
-
-
-
-\## Technologies Used
-
-
-
-\- Microsoft SQL Server
-
-\- SQL
-
-\- SQL Server Integration Services (SSIS)
-
-\- Power BI
-
-\- Power Query
-
-\- DAX
-
-
-
-\## ETL Process
-
-
-
-1\. Extract hourly electricity data and daily weather data from CSV files.
-
-2\. Load the source data into the Bronze layer using SSIS.
-
-3\. Clean, transform, and standardize the data into the Silver layer.
-
-4\. Aggregate electricity measurements by Germany-local calendar date.
-
-5\. Combine daily electricity metrics with Berlin weather data in the Gold layer.
-
-6\. Connect Power BI to the Gold layer to build the interactive dashboard.
-
-
-
-\## Repository Structure
-
-
-
-```text
-
-├── Assets/
-
-│   └── Dashboard/
-
-│       └── dashboard\_overview.png
-
-├── Data/
-
-│   ├── Raw/
-
-│   └── README.md
-
-├── SQL/
-
-├── SSIS/
-
-├── PowerBI/
-
-└── README.md
-
-```
-
-
-
-\## Key Notes
-
-
-
-\- The analysis covers the year 2019.
-
-\- Electricity demand and generation are measured in MW.
-
-\- Renewable share represents wind and solar generation only.
-
-\- Weather observations represent Berlin and should not be interpreted as nationwide German weather.
-
-\- The temperature and electricity demand analysis explores association, not causation.
-
-
-
-\## Author
-
-
-
-\*\*Sama Nabil Fetouh\*\*
+- `Data/` – Source datasets and data documentation.
+- `SQL/` – Database creation, ETL, and analysis scripts.
+- `SSIS/` – SSIS solution and ETL packages.
+- `PowerBI/` – Power BI report and semantic model.
+- `Assets/Dashboard/` – Dashboard screenshot.
 
